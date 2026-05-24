@@ -7,12 +7,3 @@ updates:
       day: monday
       time: "08:30"
       timezone: Europe/Paris
-
-  - package-ecosystem: github-actions
-    directory: /
-    schedule:
-      interval: weekly
-      day: monday
-      time: "08:45"
-      timezone: Europe/Paris
-
