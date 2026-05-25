@@ -14,5 +14,3 @@ jobs:
     uses: Jausseau/platform-ci/.github/workflows/node-checks.yml@master
     with:
       node-version: "22"
-      pnpm-version: "10"
-
