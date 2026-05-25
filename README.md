@@ -33,14 +33,18 @@ pnpm build
 
 ## Deployment
 
-Deployment is intentionally not enabled yet. Once the Cloudflare Worker exists
-and repository secrets are configured, add a deployment workflow that calls:
+Deployment is wired into CI but disabled by default. The `deploy` job runs only
+when the repository variable `CLOUDFLARE_DEPLOY_ENABLED` is set to `true`.
 
-```yaml
-uses: Jausseau/platform-ci/.github/workflows/cloudflare-worker-deploy.yml@master
-```
-
-Required GitHub secrets:
+Required GitHub repository secrets:
 
 - `CLOUDFLARE_API_TOKEN`
 - `CLOUDFLARE_ACCOUNT_ID`
+
+Required GitHub repository variable:
+
+- `CLOUDFLARE_DEPLOY_ENABLED=true`
+
+The current API is public and read-only, so `wrangler.jsonc` allows all CORS
+origins. Tighten `CORS_ORIGIN` to the production frontend URL before enabling a
+real contact endpoint.

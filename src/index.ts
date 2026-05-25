@@ -6,7 +6,7 @@ type Bindings = {
   CORS_ORIGIN?: string;
 };
 
-const defaultAllowedOrigins = ['http://localhost:5173'];
+const defaultAllowedOrigins = ['*'];
 
 const getAllowedOrigins = (configuredOrigin?: string) => {
   const configuredOrigins = configuredOrigin
@@ -24,6 +24,10 @@ app.use(
   cors({
     origin: (origin, c) => {
       const allowedOrigins = getAllowedOrigins(c.env?.CORS_ORIGIN);
+
+      if (allowedOrigins.includes('*')) {
+        return '*';
+      }
 
       if (!origin) {
         return allowedOrigins[0];

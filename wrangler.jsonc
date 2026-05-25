@@ -3,6 +3,9 @@
   "name": "cv-api",
   "main": "src/index.ts",
   "compatibility_date": "2026-05-24",
+  "vars": {
+    "CORS_ORIGIN": "*"
+  },
   "observability": {
     "enabled": true
   }
