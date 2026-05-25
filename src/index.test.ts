@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import app from './index';
-import { profile, type Profile } from './profile';
+import { type Profile, profile } from './profile';
 
 type HealthResponse = {
   service: string;
