@@ -4,7 +4,7 @@
   "main": "src/index.ts",
   "compatibility_date": "2026-05-24",
   "vars": {
-    "CORS_ORIGIN": "https://cv-web-907.pages.dev"
+    "CORS_ORIGIN": "https://alexandre-raher.pages.dev"
   },
   "observability": {
     "enabled": true
