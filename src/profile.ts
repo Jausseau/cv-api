@@ -34,7 +34,7 @@ export const profile = {
     },
     {
       label: 'LinkedIn',
-      href: 'https://www.linkedin.com/alexandre-raher',
+      href: 'https://www.linkedin.com/in/alexandre-raher',
     },
   ],
   skills: [
@@ -62,7 +62,15 @@ export const profile = {
   projects: [
     {
       name: 'CV Website',
-      description: 'A personal website built with Solid, Hono, and Cloudflare Workers.',
+      description:
+        'This site: a Solid frontend and Hono API on Cloudflare, shipped end to end through its own CI/CD pipeline.',
+      href: 'https://github.com/Jausseau/cv-web',
+    },
+    {
+      name: 'platform-ci',
+      description:
+        'Reusable GitHub Actions workflows shared across projects: a Node quality gate and guarded Cloudflare deployments.',
+      href: 'https://github.com/Jausseau/platform-ci',
     },
   ],
 } satisfies Profile;
