@@ -22,6 +22,13 @@ Run the Worker locally:
 pnpm dev
 ```
 
+Local dev needs a `.dev.vars` file (gitignored) to relax CORS, since the
+production value in `wrangler.jsonc` only allows the deployed frontend origin:
+
+```shell
+echo "CORS_ORIGIN=*" > .dev.vars
+```
+
 Run checks:
 
 ```shell
